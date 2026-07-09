@@ -1,0 +1,17 @@
+# Dependencies and local configuration
+node_modules/
+.worktrees/
+.env
+.env.*
+!.env.example
+
+# Runtime data and generated files
+data/database.json
+uploads/
+reports/
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
